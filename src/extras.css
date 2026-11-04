@@ -119,3 +119,62 @@
   .mt .num--text { width: 96px; }
   .mt th, .mt td { padding: 9px 6px; }
 }
+
+/* =====================================================================
+   MOBILE ONLY (phones, < 640px): compact "list row" menu cards
+   Photo on the left, name + Oil/Butter prices on the right,
+   so 5-6 dishes fit on one screen instead of 1-2.
+   Desktop / tablet layouts are untouched.
+   ===================================================================== */
+@media (max-width: 639px) {
+  .section { padding: 34px 0; }
+  .section__head { margin-bottom: 18px; }
+  .group { margin-bottom: 22px; }
+  .group__title { font-size: 19px; margin-bottom: 10px; gap: 6px; }
+  .group__title .gu { font-size: 13px; }
+
+  .filters { gap: 10px; margin-bottom: 16px; }
+  .search input { padding: 11px 0; font-size: 14px; }
+  .tab { padding: 8px 13px; font-size: 13px; }
+  .diet__pill { padding: 6px 11px; font-size: 12px; }
+
+  .grid { grid-template-columns: 1fr; gap: 10px; }
+
+  .card { flex-direction: row; align-items: stretch; border-radius: 16px; box-shadow: 0 3px 12px rgba(120, 53, 15, .08); }
+  .card:hover { box-shadow: 0 3px 12px rgba(120, 53, 15, .08); }
+  .card__media { flex: 0 0 108px; width: 108px; aspect-ratio: auto; min-height: 108px; align-self: stretch; }
+  .card__media::after { display: none; }
+  .card:hover .food-img { transform: none; }
+  .food-fallback { font-size: 38px; }
+  .steam { display: none !important; }
+
+  .card__badges { top: 6px; left: 6px; flex-direction: column; align-items: flex-start; gap: 3px; }
+  .badge { font-size: 9.5px; padding: 2px 7px; }
+  .badge svg { width: 10px; height: 10px; }
+
+  .card__body { padding: 10px 11px 10px 12px; gap: 5px; min-width: 0; justify-content: center; }
+  .card__title { gap: 7px; }
+  .card__title h3 { font-size: 15px; line-height: 1.2; }
+  .card__title .gu { font-size: 12px; margin-top: 1px; }
+  .veg-dot { width: 15px; height: 15px; margin-top: 2px; border-width: 1.5px; border-radius: 3px; }
+  .veg-dot i { width: 6px; height: 6px; }
+  .card__desc { font-size: 12px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+
+  .prices { gap: 6px; padding-top: 2px; flex-wrap: nowrap; }
+  .price-chip { min-width: 0; flex-direction: row; justify-content: space-between; align-items: baseline; gap: 6px; padding: 5px 9px; border-radius: 10px; }
+  .price-chip em { font-size: 10px; letter-spacing: .05em; }
+  .price-chip b { font-size: 14px; }
+  .prices--one .price-chip { flex: 0 1 auto; min-width: 0; padding: 5px 12px; }
+  .prices__ask { font-size: 12px; }
+  .prices .btn--sm { padding: 6px 11px; font-size: 12px; }
+
+  /* long button labels wrap instead of overflowing small screens */
+  .btn { white-space: normal; text-align: center; }
+  .catering__copy .btn, .reviews__cta .btn { width: 100%; }
+
+  /* very small phones */
+  @media (max-width: 359px) {
+    .card__media { flex-basis: 92px; width: 92px; min-height: 92px; }
+    .price-chip em { display: none; }
+  }
+}
