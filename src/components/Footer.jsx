@@ -18,7 +18,8 @@ export default function Footer() {
       <div className="container footer__grid">
         <div>
           <div className="brand brand--footer">
-            <span className="brand__logo" aria-hidden="true">🍛</span>
+            <img className="brand__logo" src="/icon-192.png" alt={`${BUSINESS.name} logo`} width="52" height="52" loading="lazy" decoding="async" />
+            {/* <span className="brand__logo" aria-hidden="true">🍛</span> */}
             <span className="brand__name">{BUSINESS.name}</span>
           </div>
           <p className="gu gu--light">{BUSINESS.gu}</p>

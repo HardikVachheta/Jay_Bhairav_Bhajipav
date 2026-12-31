@@ -54,7 +54,8 @@ export default function Header() {
             }}
             aria-label={BUSINESS.name}
           >
-            <span className="brand__logo" aria-hidden="true">🍛</span>
+            {/* <span className="brand__logo" aria-hidden="true">🍛</span> */}
+            <img className="brand__logo" src="/icon-192.png" alt="" width="46" height="46" decoding="async" />
             <span className="brand__text">
               <span className="brand__name">{BUSINESS.shortName}</span>
               <span className="brand__sub">Fresh • Sizzling • 100% Amul Butter</span>

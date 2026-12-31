@@ -178,3 +178,14 @@
     .price-chip em { display: none; }
   }
 }
+
+/* ---------- Brand logo image (header + footer) ---------- */
+img.brand__logo {
+  display: block; width: 46px; height: 46px; flex: none; object-fit: cover;
+  border-radius: 50%; background: none; font-size: 0;
+  box-shadow: 0 4px 12px rgba(185, 28, 28, .28);
+}
+.brand--footer img.brand__logo { width: 52px; height: 52px; box-shadow: 0 0 0 2px rgba(252, 211, 77, .45); }
+@media (max-width: 639px) {
+  img.brand__logo { width: 42px; height: 42px; }
+}

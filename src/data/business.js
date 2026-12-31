@@ -17,5 +17,5 @@ const q = encodeURIComponent(
 );
 
 export const MAP_EMBED = `https://maps.google.com/maps?q=23.083354,72.547392&hl=en&z=17&output=embed`;
-export const MAP_DIRECTIONS = `https://maps.google.com/maps?q=23.083354,72.547392&hl=en&z=17&output=embed`;
+export const MAP_DIRECTIONS = `https://www.google.com/maps/dir/?api=1&destination=23.083354,72.547392`;
 export const MAP_SEARCH = `https://www.google.com/maps/search/?api=1&query=${q}`;

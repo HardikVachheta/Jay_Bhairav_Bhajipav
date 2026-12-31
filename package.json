@@ -4,7 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host",
+    "seo": "node scripts/generate-seo.mjs",
+    "prebuild": "node scripts/generate-seo.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },
